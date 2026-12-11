@@ -18,31 +18,10 @@ Desarrollo servicios en **Java y Spring Boot**. En Clínica Colsanitas trabajé 
 
 ## Proyectos
 
-<table><tr><td valign="top" width="50%">
-
-### CCDigital
-
-**Identidad digital descentralizada**
-
-Prototipo para verificar credenciales de ciudadanía digital. Integré contratos inteligentes y microservicios en una arquitectura de identidad autosoberana.
-
-`Java` · `Spring Boot` · `Hyperledger Fabric`
-
-[Explorar el código ↗](https://github.com/Danniel0663/CCDigital-SpringBoot) · [Leer el artículo ↗](https://doi.org/10.3389/fbloc.2026.1845469)
-
-</td><td valign="top" width="50%">
-
-### Mostrador · Tienda genérica
-
-**Aplicación de comercio con microservicios**
-
-Una interfaz en React consume servicios desarrollados en Spring Boot. El repositorio incluye la configuración de despliegue para Oracle y Render.
-
-`Java` · `Spring Boot` · `React`
-
-[Explorar el código ↗](https://github.com/Danniel0663/tienda-generica)
-
-</td></tr></table>
+<table>
+<tr><td valign="top" width="50%"><a href="https://youtu.be/ccxtpGU33_Y"><img src="./assets/projects/ccdigital.jpg" alt="CCDigital en el portafolio" width="100%"></a><h3>CCDigital</h3><strong>Identidad digital</strong><p>Consulta cómo el titular de un documento autoriza su consulta y cómo Hyperledger Fabric registra el acceso.</p><p><img src="./assets/stack/java.svg" alt="Java" title="Java" height="25" width="25"> &nbsp; <img src="./assets/stack/spring.svg" alt="Spring Boot" title="Spring Boot" height="25" width="25"> &nbsp; <img src="./assets/stack/mysql.svg" alt="MySQL" title="MySQL" height="25" width="25"></p><a href="https://github.com/Danniel0663/CCDigital-SpringBoot">Ver código</a> · <a href="https://youtu.be/ccxtpGU33_Y"><strong>Ver video del prototipo ↗</strong></a> · <a href="https://doi.org/10.3389/fbloc.2026.1845469">Artículo</a></td><td valign="top" width="50%"><a href="https://mostrador-portafolio.onrender.com/"><img src="./assets/projects/mostrador.jpg" alt="Mostrador en el portafolio" width="100%"></a><h3>Mostrador</h3><strong>Gestión comercial</strong><p>Registra una venta con IVA y revisa los movimientos por cliente y el desempeño semanal de la tienda.</p><p><img src="./assets/stack/react.svg" alt="React" title="React" height="25" width="25"> &nbsp; <img src="./assets/stack/spring.svg" alt="Spring Boot" title="Spring Boot" height="25" width="25"> &nbsp; <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="25" width="25"></p><a href="https://github.com/Danniel0663/tienda-generica">Ver código</a> · <a href="https://mostrador-portafolio.onrender.com/"><strong>Abrir demo ↗</strong></a></td></tr>
+<tr><td valign="top" width="50%"><a href="https://andina-trading.onrender.com/"><img src="./assets/projects/andina-trading.jpg" alt="Andina Trading en el portafolio" width="100%"></a><h3>Andina Trading</h3><strong>Simulación bursátil</strong><p>Explora cotizaciones y practica la compra y venta de acciones con un saldo ficticio.</p><p><img src="./assets/stack/java.svg" alt="Java" title="Java" height="25" width="25"> &nbsp; <img src="./assets/stack/spring.svg" alt="Spring Boot" title="Spring Boot" height="25" width="25"> &nbsp; <img src="./assets/stack/astro.svg" alt="Astro" title="Astro" height="25" width="25"></p><a href="https://github.com/Danniel0663/AndinaTrading">Ver código</a> · <a href="https://andina-trading.onrender.com/"><strong>Abrir demo ↗</strong></a></td><td valign="top" width="50%"><a href="https://danniel0663.github.io/CalculadoraIPV4/"><img src="./assets/projects/calculadora-ipv4.jpg" alt="Calculadora IPv4 en el portafolio" width="100%"></a><h3>Calculadora IPv4</h3><strong>Redes y subredes</strong><p>Introduce una dirección IPv4 y cambia el prefijo CIDR para comparar los límites de cada subred.</p><p><img src="./assets/stack/astro.svg" alt="Astro" title="Astro" height="25" width="25"> &nbsp; <img src="./assets/stack/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" height="25" width="25"> &nbsp; <img src="./assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" height="25" width="25"></p><a href="https://github.com/Danniel0663/CalculadoraIPV4">Ver código</a> · <a href="https://danniel0663.github.io/CalculadoraIPV4/"><strong>Abrir demo ↗</strong></a></td></tr>
+</table>
 
 ### Nuevos proyectos
 
@@ -51,13 +30,6 @@ Una interfaz en React consume servicios desarrollados en Spring Boot. El reposit
 <tr><td valign="top" width="50%"><a href="https://danniel0663.github.io/Sales-Intelligence/"><img src="https://raw.githubusercontent.com/Danniel0663/Sales-Intelligence/HEAD/docs/dashboard.png" alt="Vista de Sales-Intelligence" width="100%"></a><h3>Sales Intelligence</h3><strong>Analítica comercial</strong><p>Compara ventas y devoluciones, explora segmentos de clientes y consulta el pronóstico de ingresos.</p><p><img src="./assets/stack/python.svg" alt="Python" title="Python" height="25" width="25"> &nbsp; <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="25" width="25"> &nbsp; <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" height="25" width="25"></p><a href="https://github.com/Danniel0663/Sales-Intelligence">Ver código</a> · <a href="https://danniel0663.github.io/Sales-Intelligence/"><strong>Abrir demo ↗</strong></a></td><td valign="top" width="50%"><a href="https://danniel0663.github.io/EnterpriseTrack/"><img src="https://raw.githubusercontent.com/Danniel0663/EnterpriseTrack/HEAD/docs/dashboard.png" alt="Vista de EnterpriseTrack" width="100%"></a><h3>EnterpriseTrack</h3><strong>Operaciones industriales</strong><p>Crea una orden de trabajo y observa cómo el consumo de materiales cambia el inventario y las alertas.</p><p><img src="./assets/stack/react.svg" alt="React" title="React" height="25" width="25"> &nbsp; <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" height="25" width="25"> &nbsp; <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="25" width="25"></p><a href="https://github.com/Danniel0663/EnterpriseTrack">Ver código</a> · <a href="https://danniel0663.github.io/EnterpriseTrack/"><strong>Abrir demo ↗</strong></a></td></tr>
 <tr><td valign="top" colspan="2"><a href="https://danniel0663.github.io/PRADOX/"><img src="https://raw.githubusercontent.com/Danniel0663/PRADOX/HEAD/docs/dashboard.png" alt="Vista de PRADOX" width="48%"></a><h3>PRADOX</h3><strong>Seguimiento de hábitos</strong><p>Marca una sesión y compara tu progreso durante los últimos 7 y 30 días.</p><p><img src="./assets/stack/flutter.svg" alt="Flutter" title="Flutter" height="25" width="25"> &nbsp; <img src="./assets/stack/firebase.svg" alt="Firebase" title="Firebase" height="25" width="25"> &nbsp; <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" height="25" width="25"></p><a href="https://github.com/Danniel0663/PRADOX">Ver código</a> · <a href="https://danniel0663.github.io/PRADOX/"><strong>Abrir demo ↗</strong></a></td></tr>
 </table>
-
-### Más proyectos
-
-| Proyecto | Qué puedes explorar |
-| --- | --- |
-| [Andina Trading](https://github.com/Danniel0663/AndinaTrading) | Simulador bursátil para consultar cotizaciones y practicar compraventas con saldo ficticio. |
-| [Calculadora IPv4](https://github.com/Danniel0663/CalculadoraIPV4) | Herramienta de redes para calcular una subred a partir de una dirección IPv4 y un prefijo CIDR. |
 
 ## Experiencia
 
