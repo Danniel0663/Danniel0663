@@ -44,20 +44,18 @@ Una interfaz en React consume servicios desarrollados en Spring Boot. El reposit
 
 </td></tr></table>
 
-### Datos y aprendizaje automático
+### Nuevos proyectos
+
+<table>
+<tr><td valign="top" width="50%"><a href="https://danniel0663.github.io/ContractScope/"><img src="https://raw.githubusercontent.com/Danniel0663/ContractScope/HEAD/dashboard/preview.jpg" alt="Vista de ContractScope" width="100%"></a><h3>ContractScope</h3><strong>Contratación pública</strong><p>Explora los contratos de SECOP II por departamento y modalidad de contratación.</p><p><img src="./assets/stack/apacheairflow.svg" alt="Apache Airflow" title="Apache Airflow" height="25" width="25"> &nbsp; <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="25" width="25"> &nbsp; <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" height="25" width="25"></p><a href="https://github.com/Danniel0663/ContractScope">Ver código</a> · <a href="https://danniel0663.github.io/ContractScope/"><strong>Abrir demo ↗</strong></a></td><td valign="top" width="50%"><a href="https://danniel0663.github.io/FraudGuard/"><img src="https://raw.githubusercontent.com/Danniel0663/FraudGuard/HEAD/docs/dashboard.png" alt="Vista de FraudGuard" width="100%"></a><h3>FraudGuard</h3><strong>Detección de fraude</strong><p>Puntúa una transacción con XGBoost y documenta tu decisión en la cola de revisión.</p><p><img src="./assets/stack/python.svg" alt="Python" title="Python" height="25" width="25"> &nbsp; <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" height="25" width="25"> &nbsp; <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="25" width="25"></p><a href="https://github.com/Danniel0663/FraudGuard">Ver código</a> · <a href="https://danniel0663.github.io/FraudGuard/"><strong>Abrir demo ↗</strong></a></td></tr>
+<tr><td valign="top" width="50%"><a href="https://danniel0663.github.io/Sales-Intelligence/"><img src="https://raw.githubusercontent.com/Danniel0663/Sales-Intelligence/HEAD/docs/dashboard.png" alt="Vista de Sales-Intelligence" width="100%"></a><h3>Sales Intelligence</h3><strong>Analítica comercial</strong><p>Compara ventas y devoluciones, explora segmentos de clientes y consulta el pronóstico de ingresos.</p><p><img src="./assets/stack/python.svg" alt="Python" title="Python" height="25" width="25"> &nbsp; <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="25" width="25"> &nbsp; <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" height="25" width="25"></p><a href="https://github.com/Danniel0663/Sales-Intelligence">Ver código</a> · <a href="https://danniel0663.github.io/Sales-Intelligence/"><strong>Abrir demo ↗</strong></a></td><td valign="top" width="50%"><a href="https://danniel0663.github.io/EnterpriseTrack/"><img src="https://raw.githubusercontent.com/Danniel0663/EnterpriseTrack/HEAD/docs/dashboard.png" alt="Vista de EnterpriseTrack" width="100%"></a><h3>EnterpriseTrack</h3><strong>Operaciones industriales</strong><p>Crea una orden de trabajo y observa cómo el consumo de materiales cambia el inventario y las alertas.</p><p><img src="./assets/stack/react.svg" alt="React" title="React" height="25" width="25"> &nbsp; <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" height="25" width="25"> &nbsp; <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="25" width="25"></p><a href="https://github.com/Danniel0663/EnterpriseTrack">Ver código</a> · <a href="https://danniel0663.github.io/EnterpriseTrack/"><strong>Abrir demo ↗</strong></a></td></tr>
+<tr><td valign="top" colspan="2"><a href="https://danniel0663.github.io/PRADOX/"><img src="https://raw.githubusercontent.com/Danniel0663/PRADOX/HEAD/docs/dashboard.png" alt="Vista de PRADOX" width="48%"></a><h3>PRADOX</h3><strong>Seguimiento de hábitos</strong><p>Marca una sesión y compara tu progreso durante los últimos 7 y 30 días.</p><p><img src="./assets/stack/flutter.svg" alt="Flutter" title="Flutter" height="25" width="25"> &nbsp; <img src="./assets/stack/firebase.svg" alt="Firebase" title="Firebase" height="25" width="25"> &nbsp; <img src="./assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" height="25" width="25"></p><a href="https://github.com/Danniel0663/PRADOX">Ver código</a> · <a href="https://danniel0663.github.io/PRADOX/"><strong>Abrir demo ↗</strong></a></td></tr>
+</table>
+
+### Más proyectos
 
 | Proyecto | Qué puedes explorar |
 | --- | --- |
-| [ContractScope](https://github.com/Danniel0663/ContractScope) | Análisis de contratación pública colombiana con datos de SECOP II. Airflow coordina el procesamiento y Power BI presenta los resultados. |
-| [FraudGuard](https://github.com/Danniel0663/FraudGuard) | Detección de posibles fraudes en datos históricos con XGBoost y una cola de revisión en PostgreSQL. |
-| [Sales Intelligence](https://github.com/Danniel0663/Sales-Intelligence) | Análisis de ventas de comercio electrónico con segmentación de clientes por recencia, frecuencia y valor de compra, pronósticos de ingresos y tableros en Power BI. |
-
-### Aplicaciones y herramientas
-
-| Proyecto | Qué puedes explorar |
-| --- | --- |
-| [EnterpriseTrack](https://github.com/Danniel0663/EnterpriseTrack) | Seguimiento de órdenes de trabajo industriales, avances, inventario y alertas desde una interfaz en React y una API en FastAPI. |
-| [PRADOX](https://github.com/Danniel0663/PRADOX) | Seguimiento de hábitos con Flutter, autenticación con Firebase y persistencia en PostgreSQL. |
 | [Andina Trading](https://github.com/Danniel0663/AndinaTrading) | Simulador bursátil para consultar cotizaciones y practicar compraventas con saldo ficticio. |
 | [Calculadora IPv4](https://github.com/Danniel0663/CalculadoraIPV4) | Herramienta de redes para calcular una subred a partir de una dirección IPv4 y un prefijo CIDR. |
 
