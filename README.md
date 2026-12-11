@@ -2,13 +2,19 @@
 
 <div align="center">
 
+<h1>Hola, soy Danniel.</h1>
+
+<img src="./roles.svg" width="620" alt="Desarrollador backend junior · Investigador en blockchain · Gobierno de datos">
+
+[Ver mi portafolio ↗](https://danniel-parra-portafolio.pages.dev/)
+
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="38" height="38" alt="Java" title="Java"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" width="38" height="38" alt="Spring Boot" title="Spring Boot"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/googlecloud/googlecloud-original.svg" width="38" height="38" alt="Google Cloud" title="Google Cloud"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azure/azure-original.svg" width="38" height="38" alt="Azure" title="Azure"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="38" height="38" alt="MongoDB" title="MongoDB">
 
 [Proyectos](#proyectos)　·　[Experiencia](#experiencia)　·　[Formación](#formación)　·　[Publicaciones](#publicaciones)　·　[LinkedIn ↗](https://www.linkedin.com/in/danniel-alejandro-parra-chavarro-335135322/)
 
 </div>
 
-Desarrollo servicios en **Java y Spring Boot**. En Clínica Colsanitas trabajé en la calidad y anonimización de datos clínicos. En la Universidad El Bosque investigué cómo verificar credenciales digitales con **Hyperledger Fabric**. Estos son dos proyectos donde puedes explorar mi código.
+Desarrollo servicios en **Java y Spring Boot**. En Clínica Colsanitas trabajé en la calidad y anonimización de datos clínicos. En la Universidad El Bosque investigué cómo verificar credenciales digitales con **Hyperledger Fabric**.
 
 ## Proyectos
 
@@ -26,7 +32,7 @@ Prototipo para verificar credenciales de ciudadanía digital. Integré contratos
 
 </td><td valign="top" width="50%">
 
-### Tienda genérica
+### Mostrador · Tienda genérica
 
 **Aplicación de comercio con microservicios**
 
@@ -37,6 +43,23 @@ Una interfaz en React consume servicios desarrollados en Spring Boot. El reposit
 [Explorar el código ↗](https://github.com/Danniel0663/tienda-generica)
 
 </td></tr></table>
+
+### Datos y aprendizaje automático
+
+| Proyecto | Qué puedes explorar |
+| --- | --- |
+| [ContractScope](https://github.com/Danniel0663/ContractScope) | Análisis de contratación pública colombiana con datos de SECOP II. Airflow coordina el procesamiento y Power BI presenta los resultados. |
+| [FraudGuard](https://github.com/Danniel0663/FraudGuard) | Detección de posibles fraudes en datos históricos con XGBoost y una cola de revisión en PostgreSQL. |
+| [Sales Intelligence](https://github.com/Danniel0663/Sales-Intelligence) | Análisis de ventas de comercio electrónico con segmentación de clientes por recencia, frecuencia y valor de compra, pronósticos de ingresos y tableros en Power BI. |
+
+### Aplicaciones y herramientas
+
+| Proyecto | Qué puedes explorar |
+| --- | --- |
+| [EnterpriseTrack](https://github.com/Danniel0663/EnterpriseTrack) | Seguimiento de órdenes de trabajo industriales, avances, inventario y alertas desde una interfaz en React y una API en FastAPI. |
+| [PRADOX](https://github.com/Danniel0663/PRADOX) | Seguimiento de hábitos con Flutter, autenticación con Firebase y persistencia en PostgreSQL. |
+| [Andina Trading](https://github.com/Danniel0663/AndinaTrading) | Simulador bursátil para consultar cotizaciones y practicar compraventas con saldo ficticio. |
+| [Calculadora IPv4](https://github.com/Danniel0663/CalculadoraIPV4) | Herramienta de redes para calcular una subred a partir de una dirección IPv4 y un prefijo CIDR. |
 
 ## Experiencia
 
